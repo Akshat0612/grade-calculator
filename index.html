@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Grade Calculator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="card">
+    <h1>Grade Calculator</h1>
+    <p class="subtitle">Add your marks to see the total, average and grade.</p>
+
+    <div class="row">
+      <input id="markInput" type="number" min="0" max="100" placeholder="Mark (0-100)" />
+      <button id="addBtn">Add</button>
+      <button id="resetBtn" class="ghost">Reset</button>
+    </div>
+
+    <ul id="markList"></ul>
+
+    <div class="result">
+      <p>Total: <strong id="totalOut">0</strong></p>
+      <p>Average: <strong id="averageOut">0</strong></p>
+      <p>Grade: <strong id="gradeOut">-</strong></p>
+    </div>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
