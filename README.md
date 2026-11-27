@@ -4,7 +4,7 @@ A small web application that calculates the total, average and letter grade
 from a list of student marks. Created for DevOps project
 
 ## Features
-- Add marks, compute total, compute average, and letter grade
+- Add marks, compute total, compute average, and letter grade, and pass/fail status
 
 ## Tech Stack
 - HTML, CSS, vanilla JavaScript
