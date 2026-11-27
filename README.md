@@ -1,7 +1,7 @@
 # Grade Calculator
 
 A small web application that calculates the total, average and letter grade
-from a list of student marks.
+from a list of student marks. Created for DevOps project
 
 ## Features
 - Add marks, compute total, compute average, and letter grade
