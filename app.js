@@ -29,6 +29,10 @@ function calculateGrade(average) {
   return "F";
 }
 
+function isPassing(average) {
+  return average >= 60;
+}
+
 // --- page wiring (browser only) ---
 if (typeof document !== "undefined") {
   const markInput = document.getElementById("markInput");
@@ -54,5 +58,5 @@ if (typeof document !== "undefined") {
 }
 
 if (typeof module !== "undefined" && module.exports) {
-  module.exports = { addMark, calculateTotal, calculateAverage, calculateGrade };
+  module.exports = { addMark, calculateTotal, calculateAverage, calculateGrade, isPassing };
 }
