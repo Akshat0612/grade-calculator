@@ -29,6 +29,12 @@ function calculateGrade(average) {
   return "F";
 }
 
+function calculateWeighted(weights) {
+  if (marks.length === 0 || weights.length !== marks.length) return 0;
+  const totalWeight = weights.reduce((sum, w) => sum + w, 0);
+  return marks.reduce((sum, mark, i) => sum + mark * weights[i], 0) / totalWeight;
+}
+
 // --- page wiring (browser only) ---
 if (typeof document !== "undefined") {
   const markInput = document.getElementById("markInput");
@@ -54,5 +60,5 @@ if (typeof document !== "undefined") {
 }
 
 if (typeof module !== "undefined" && module.exports) {
-  module.exports = { addMark, calculateTotal, calculateAverage, calculateGrade };
+  module.exports = { addMark, calculateTotal, calculateAverage, calculateGrade, calculateWeighted };
 }
